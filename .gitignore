@@ -1,0 +1,37 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.egg-info/
+build/
+dist/
+# Testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+# Local data and generated outputs
+/data/
+/artifacts/
+**/data/raw/
+**/data/processed/
+**/artifacts/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+mlruns/
+wandb/
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.log
